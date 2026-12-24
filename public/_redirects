@@ -1,0 +1,14 @@
+/billing https://tivlin.in/billing/ 302
+/billing/* https://tivlin.in/billing/:splat 302
+/login https://tivlin.in/login/ 302
+/login/* https://tivlin.in/login/:splat 302
+/admin https://tivlin.in/admin/ 302
+/admin/* https://tivlin.in/admin/:splat 302
+/store https://tivlin.in/store/ 301
+/store/* https://tivlin.in/store/:splat 301
+/returns/* https://tivlin.in/returns/:splat 301
+/feeds/* https://tivlin.in/feeds/:splat 301
+/media/* https://tivlin.in/media/:splat 301
+/img/* https://tivlin.in/img/:splat 301
+/api/* https://tivlin.in/api/:splat 307
+/mcp https://tivlin.in/mcp 307
