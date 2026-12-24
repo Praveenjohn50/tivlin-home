@@ -1,7 +1,7 @@
 {
   "name": "tivlin-home",
   "compatibility_date": "2026-10-01",
-  "workers_dev": false,
+  "workers_dev": true,
   // Added when tivlin.com is moved off the shop's website: "routes": [{ "pattern": "tivlin.com", "custom_domain": true }, { "pattern": "www.tivlin.com", "custom_domain": true }],
   "assets": { "directory": "./public" }
 }
